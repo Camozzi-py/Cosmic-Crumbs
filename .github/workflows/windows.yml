@@ -1,0 +1,19 @@
+name: Build and test the Windows game
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile, test, and package
+        shell: cmd
+        run: build.cmd
+      - name: Test startup, input, and save restoration
+        shell: pwsh
+        run: ./tests/windows-smoke.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Cosmic-Crumbs-Windows-x64
+          path: build/Cosmic-Crumbs-1.0.1-Windows-x64.zip

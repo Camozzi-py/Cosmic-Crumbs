@@ -1,4 +1,4 @@
-Cosmic Crumbs 1.0.0
+Cosmic Crumbs 1.0.1
 Windows 10 / 11, x64
 
 Extract this ZIP and open CosmicCrumbs.exe. The game runs offline.

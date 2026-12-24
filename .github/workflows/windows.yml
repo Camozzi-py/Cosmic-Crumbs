@@ -16,4 +16,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Cosmic-Crumbs-Windows-x64
-          path: build/Cosmic-Crumbs-1.0.0-Windows-x64.zip
+          path: build/Cosmic-Crumbs-1.0.1-Windows-x64.zip

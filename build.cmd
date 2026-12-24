@@ -17,12 +17,12 @@ pushd build
 set "flags=/nologo /TC /std:c11 /O2 /MT /W4 /utf-8 /D_CRT_SECURE_NO_WARNINGS"
 cl %flags% ..\tests\game_tests.c ..\src\game.c ..\src\save.c /Fe:GameTests.exe || goto :failed
 GameTests.exe || goto :failed
-cl %flags% ..\src\windows.c ..\src\screen.c ..\src\game.c ..\src\save.c app.res /Fe:CosmicCrumbs.exe /link /SUBSYSTEM:WINDOWS /MACHINE:X64 /MANIFEST:NO user32.lib gdi32.lib shell32.lib comdlg32.lib winmm.lib || goto :failed
+cl %flags% ..\src\windows.c ..\src\screen.c ..\src\game.c ..\src\save.c /Fe:CosmicCrumbs.exe /link app.res /SUBSYSTEM:WINDOWS /MACHINE:X64 /MANIFEST:NO user32.lib gdi32.lib shell32.lib comdlg32.lib winmm.lib || goto :failed
 copy /y ..\PLAY.txt PLAY.txt >nul || goto :failed
-powershell -NoProfile -Command "Compress-Archive -LiteralPath 'CosmicCrumbs.exe','PLAY.txt' -DestinationPath 'Cosmic-Crumbs-1.0.0-Windows-x64.zip' -Force"
+tar.exe -a -cf Cosmic-Crumbs-1.0.1-Windows-x64.zip CosmicCrumbs.exe PLAY.txt
 if errorlevel 1 goto :failed
 popd
-echo Ready: build\CosmicCrumbs.exe and build\Cosmic-Crumbs-1.0.0-Windows-x64.zip
+echo Ready: build\CosmicCrumbs.exe and build\Cosmic-Crumbs-1.0.1-Windows-x64.zip
 exit /b 0
 :failed
 popd

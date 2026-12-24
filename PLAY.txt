@@ -1,0 +1,27 @@
+Cosmic Crumbs 1.0.0
+Windows 10 / 11, x64
+
+Extract this ZIP and open CosmicCrumbs.exe. The game runs offline.
+Click the cookie or press Space. At 15 cookies, buy an Auto Clicker in
+the Supply shop. Open Upgrades to find Precision Pointers. It costs
+38 cookies and doubles both manual clicks and Auto Clicker production.
+
+Click a shop row to buy. Choose x1, x10 or Max for bulk purchases.
+Use Tab or Shift+Tab to move focus and Enter to activate a control.
+Click Muted to turn on sound. Bakery stats shows lifetime totals.
+
+Your bakery saves after game actions, every 15 seconds during play,
+and on normal exit. Ctrl+S or Save game > Save now saves immediately.
+The default save is %LOCALAPPDATA%\CosmicCrumbs\save.json.
+Closing the window can earn up to eight hours of automated production.
+
+To move an existing browser bakery, open the original Cosmic Crumbs HTML
+in the same browser and location you used before. Choose Save game >
+Export save. In the desktop game, choose Save game > Import save and
+select that JSON file. Confirm only if you want it to replace the current
+bakery. You can export from the desktop game and import into the browser
+the same way. Each edition keeps its own progress between transfers.
+
+To give someone a fresh copy, share the Windows ZIP. Each Windows user
+gets a separate bakery. Replacing the executable preserves the usual
+save location. The executable is unsigned.

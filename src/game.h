@@ -7,6 +7,30 @@ typedef struct {
     double cookies, baked, clicks, at;
     int owned[PRODUCERS], upgrades[PRODUCERS], sound;
 } Game;
+typedef enum {
+    RARITY_NONE = 0,
+    RARITY_COMMON = 1,
+    RARITY_UNCOMMON = 2,
+    RARITY_RARE = 3,
+    RARITY_EPIC = 4,
+    RARITY_LEGENDARY = 5,
+    RARITY_SUPREME = 6
+} UpgradeRarity;
+typedef enum {
+    UPGRADE_NONE = 0,
+    UPGRADE_STANDARD = 1,
+    UPGRADE_UNIQUE = 2,
+    UPGRADE_SYNERGY = 3
+} UpgradeType;
+typedef struct {
+    const char *name;
+    const char *description;
+    UpgradeRarity rarity;
+    UpgradeType type;
+    double base_cost;
+    double multiplier;
+    int max_level;
+} Upgrade;
 typedef struct { const char *name, *upgrade; int cost, rate; } Producer;
 typedef struct { int count; double cost; } Offer;
 extern const Producer shop[PRODUCERS];
